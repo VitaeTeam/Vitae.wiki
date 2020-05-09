@@ -1,0 +1,5 @@
+*[Home](https://github.com/VitaeTeam/Vitae/wiki/Vitae-Wiki-Home)
+*[Installation](https://github.com/VitaeTeam/Vitae/wiki/installation)
+    * [Linux](https://github.com/VitaeTeam/Vitae/wiki/installation-linux)
+    * [Mac](https://github.com/VitaeTeam/Vitae/wiki/installation-mac)
+    * [Windows](https://github.com/VitaeTeam/Vitae/wiki/installation-windows)
